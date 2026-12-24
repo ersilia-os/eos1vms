@@ -1,0 +1,4334 @@
+{
+  "eos_id": "eos1vms",
+  "slug": "chembl-multitask-descriptor",
+  "task": "Annotation",
+  "subtask": "Activity prediction",
+  "status": "pointers_only",
+  "caveat": "Trained on ChEMBL 28 activities for 616 proteins, chosen with strict filters; the table was not published, but the authors' script makes it. A compound is active below 30 nM for kinases, 100 nM for GPCRs and nuclear receptors, 10 uM for ion channels and 1 uM for the rest.",
+  "licence_note": "No data is stored. ChEMBL is CC BY-SA 3.0, as in the October record.",
+  "label_origin": "measured",
+  "negatives": "measured",
+  "training_subset": "none",
+  "data_match": "none",
+  "endpoints": [
+    {
+      "name": "chembl1075104",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/",
+      "evidence": "The shipped chembl_28_multitask.onnx is identical to the authors' file; train_chembl_multitask.py at commit 1af4f242 of chembl/chembl_multitask_model trains the released model on the whole table; extract_format_dataset.py sets the cuts. December 2026 review.",
+      "confidence": "high"
+    },
+    {
+      "name": "chembl1075110",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1075126",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1075138",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1075145",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1075189",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1075232",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1075317",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1163101",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1163125",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1250348",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1255150",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1287622",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1293224",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1293226",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1293231",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1293232",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1293237",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1293255",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1293277",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1293289",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1293299",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1741186",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1744525",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1781",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1782",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1784",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1785",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1790",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1792",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1795086",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1795116",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1800",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1801",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1804",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1808",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1811",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1821",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1824",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1825",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1827",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1829",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1833",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1835",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1836",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1844",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1849",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1850",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1853",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1855",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1860",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1862",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1865",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1867",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1868",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1871",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1875",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1878",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1881",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1889",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1898",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1900",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1901",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1902",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1906",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1907",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1908",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1908389",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1913",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1914",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1916",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1917",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1921",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1926",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1929",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1936",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1937",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1942",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1944",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1945",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1946",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1947",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1951",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1952",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1955",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1957",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1963",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1966",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1968",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1974",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1977",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1978",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1980",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1983",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1985",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1991",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1994",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl1995",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2000",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2001",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2002",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2003",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2007",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2007625",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2008",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2010631",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2014",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2016",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl202",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2026",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2028",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl203",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2034",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2035",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2039",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl204",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2041",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2047",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2049",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl205",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2051",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2056",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl206",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2061",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2069",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl208",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2083",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl209",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl210",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2107",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl211",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl213",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl214",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2146302",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2147",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2148",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl215",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl216",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl217",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2176771",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2179",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl218",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2185",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl219",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl220",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2207",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2208",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl221",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl222",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl223",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2231",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl224",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2243",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl225",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl226",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2265",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl227",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2274",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2276",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl228",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2285",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl229",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2292",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl230",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2304404",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl231",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2311243",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2318",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl232",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2326",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2327",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl233",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2334",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2336",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2337",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl234",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2345",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl235",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl236",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2363",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2366505",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2366516",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2366517",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl237",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2373",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl238",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl239",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2392",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl240",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2409",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl241",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2413",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2414",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl242",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2425",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl243",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2431",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2434",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl244",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl245",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl246",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl247",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl248",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2487",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl249",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2492",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl250",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2508",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl251",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl252",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2525",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2527",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl253",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2534",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl254",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl255",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl256",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2564",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2568",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl257",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2575",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl258",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2581",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl259",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2590",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2599",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl260",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2608",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl261",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl262",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2622",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl263",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2637",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl264",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl265",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2652",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl267",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl268",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl269",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2695",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl270",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl273",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2730",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2736",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl274",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2742",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl275",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2756",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl276",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2781",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2782",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2789",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl279",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl280",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2808",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2815",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2820",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2828",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl283",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2835",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl284",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2842",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl285",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2850",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2851",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2854",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2857",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2858",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl286",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2868",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl287",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2871",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl288",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl289",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2902",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2903",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2916",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2949",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2954",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2955",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2959",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2966",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2971",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2973",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl298",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl299",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2993",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl2996",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3004",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl301",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3012",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl302",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3024",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3025",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3028",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3037",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl304",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3045",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3048",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3066",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3072",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl308",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3081",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl309",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3105",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3116",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl312",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl313",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3130",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3138",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3142",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3145",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl315",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3155",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3157",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3160",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl318",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3181",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl319",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3192",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3198",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3199",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3202",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl321",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl322",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3222",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3223",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3227",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3229",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3230",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3231",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3234",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl324",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3242",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3247",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl325",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3251",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl326",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3267",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3268",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3286",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3308",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl331",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3310",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3318",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl332",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl333",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl335",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3351",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3356",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3358",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3360",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3371",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3374",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl338",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl339",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3392948",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3397",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl340",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3426",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl344",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3464",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3468",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3471",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3473",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3474",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3486",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3501",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3508",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3510",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3524",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3529",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3553",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3559",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3563",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3568",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3571",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3572",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3577",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3582",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3587",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3589",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3594",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3602",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3614",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3616",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3622",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3629",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3638344",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3649",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3650",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3663",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3687",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3691",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3706",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3710",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3713062",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3714130",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3717",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3719",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3729",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3759",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3764",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3766",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3769",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3772",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3776",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3778",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3785",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3788",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3795",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3797",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3798",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3807",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3815",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3816",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3819",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3820",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3833",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3837",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3869",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3880",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3884",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3891",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3892",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3905",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3906",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3910",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3911",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3920",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3921",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3922",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3943",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3948",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3949",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3952",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3959",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3969",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3973",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3974",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3975",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3976",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3979",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3983",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3988583",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3991",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3996",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl3998",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4005",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4015",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4018",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4026",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4040",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4068",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4072",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4073",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4077",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4078",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4080",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4093",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4096",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4102",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4123",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4124",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4128",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4130",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4142",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4143",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4153",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4158",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4159",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4179",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4188",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4191",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4198",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4203",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4204",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4227",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4235",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4247",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4261",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4282",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4296",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4296301",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4302",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4303",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4308",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4315",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4321",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4333",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4354",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4361",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4372",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4393",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4394",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4409",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4411",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4414",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4422",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4427",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4429",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4439",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4441",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4462",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4471",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4477",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4481",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4489",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4501",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4506",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4508",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4523",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4550",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4561",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4566",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4578",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4581",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4588",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4599",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4607",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4608",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4616",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4618",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4625",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4630",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4644",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4657",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4662",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4681",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4685",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4691",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4722",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4766",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4768",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4774",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4777",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4780",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4789",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4792",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4793",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4801",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4816",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4822",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4829",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4835",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4893",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4895",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4898",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4908",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4937",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4975",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4979",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl4980",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5017",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5023",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5024",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5071",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5076",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5077",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5103",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5113",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5136",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5137",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5145",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5147",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5162",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5251",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5263",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5282",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5331",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5373",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5375",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5393",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5407",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5408",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5409",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5414",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5441",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5443",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5462",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5464",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5469",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5471",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5491",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5514",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5567",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5619",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5645",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5646",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5652",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5658",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5697",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5719",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5747",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5763",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5805",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5815",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5879",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5888",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5896",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5932",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5936",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5971",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl5979",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl6009",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl6032",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl6080",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl6110",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl6115",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl6135",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl6136",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl6140",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl6141",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl6164",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl6175",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    },
+    {
+      "name": "chembl6184",
+      "status": "missing",
+      "reason_code": "not_yet_stored",
+      "reason": "Can be rebuilt from ChEMBL 28 with the authors' script",
+      "dataset_url": "https://ftp.ebi.ac.uk/pub/databases/chembl/ChEMBLdb/releases/chembl_28/"
+    }
+  ],
+  "migration": {
+    "from": "October 2026 collection record (README and coverage table)",
+    "collected": "October 2026",
+    "converted": "2026-12-24"
+  }
+}
